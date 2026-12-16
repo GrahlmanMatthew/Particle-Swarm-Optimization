@@ -11,19 +11,19 @@ repos:
     hooks:
       - id: spotless
         name: spotless check
-        entry: ./mvnw -q spotless:check
+        entry: mvnw.cmd -q spotless:check
         language: system
         pass_filenames: false
         types: [java]
       - id: checkstyle
         name: checkstyle
-        entry: ./mvnw -q checkstyle:check
+        entry: mvnw.cmd -q checkstyle:check
         language: system
         pass_filenames: false
         types: [java]
       - id: test
         name: maven test
-        entry: ./mvnw -q test
+        entry: mvnw.cmd -q test
         language: system
         pass_filenames: false
         types: [java]
