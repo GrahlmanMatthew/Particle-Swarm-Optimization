@@ -86,7 +86,7 @@ Build the JAR first (bundles all dependencies into a single file):
 Then run it directly — no Maven required:
 
 ```bash
-java -jar target/pso-0.1.0-jar-with-dependencies.jar --dimensions 30
+java -jar target/pso-1.0.0-jar-with-dependencies.jar --dimensions 30
 ```
 
 Pre-built JARs are attached to each [GitHub release](https://github.com/GrahlmanMatthew/Particle-Swarm-Optimization/releases).
