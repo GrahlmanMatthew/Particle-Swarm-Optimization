@@ -18,7 +18,7 @@ public final class Constants {
   // Default PSO parameters
   public static final int DEFAULT_DIMENSIONS = 30;
   public static final int DEFAULT_PARTICLES = 30;
-  public static final int DEFAULT_ITERATIONS = 1000;
+  public static final int DEFAULT_ITERATIONS = 400;
   public static final int DEFAULT_RUNS = 5;
   public static final double DEFAULT_W = 0.729;
   public static final double DEFAULT_C1 = 1.496;
