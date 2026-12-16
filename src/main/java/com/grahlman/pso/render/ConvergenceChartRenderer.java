@@ -249,7 +249,7 @@ public final class ConvergenceChartRenderer {
     drawLegendEntry(g, lx + 10, ly + 22, ChartPalette.RUN_LINE, false, "PSO runs");
     drawLegendEntry(g, lx + 10, ly + 46, ChartPalette.AVERAGE_LINE, false, "PSO average");
     drawLegendEntry(
-        g, lx + 10, ly + 70, ChartPalette.RANDOM_SEARCH_LINE, true, "Random search mean");
+        g, lx + 10, ly + 70, ChartPalette.RANDOM_SEARCH_LINE, true, "Random search best");
   }
 
   private void drawLegendEntry(
